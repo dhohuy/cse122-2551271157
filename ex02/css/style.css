@@ -50,11 +50,17 @@ body {
   display: block;
   width: 260px;
   max-width: 44%;
-  height: auto;
   margin: 0 0 18px 14px;
+  overflow: hidden;
   border: 3px solid rgb(255 255 255 / 85%);
   border-radius: 4px;
   box-shadow: 0 4px 12px rgb(0 0 0 / 28%);
+}
+
+.great-wall img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 @media (max-width: 600px) {

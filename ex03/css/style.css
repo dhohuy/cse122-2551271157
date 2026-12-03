@@ -63,10 +63,16 @@ main {
   display: block;
   width: 260px;
   max-width: 45%;
-  height: auto;
   margin: 0 0 14px 18px;
+  overflow: hidden;
   border-radius: 6px;
   box-shadow: 0 4px 12px rgba(11, 61, 92, 0.2);
+}
+
+.vinh-ha-long img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 @media (max-width: 560px) {
