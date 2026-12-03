@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" role="img" aria-labelledby="title desc">
+  <title id="title">Dầu gội Double Rich</title>
+  <desc id="desc">Hai chai dầu gội màu đỏ và vàng trên nền ánh sáng đỏ.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#ffddd0"/>
+      <stop offset=".48" stop-color="#ff4b3b"/>
+      <stop offset="1" stop-color="#b80024"/>
+    </linearGradient>
+    <linearGradient id="bottle" x2="1" y2=".2">
+      <stop stop-color="#a8001e"/>
+      <stop offset=".26" stop-color="#f31c32"/>
+      <stop offset=".72" stop-color="#d50024"/>
+      <stop offset="1" stop-color="#8d0018"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="1" y2="1">
+      <stop stop-color="#fff5a8"/>
+      <stop offset=".5" stop-color="#ffcf39"/>
+      <stop offset="1" stop-color="#df7b0b"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.2" width="1.7" height="1.6">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dx="4" dy="8" result="blur"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".3"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="360" height="520" fill="url(#bg)"/>
+  <path d="M0 400Q70 360 135 410T270 390t90 6v124H0z" fill="#fff" opacity=".8"/>
+  <path d="M0 426q80-38 145 8t215-8M0 464q88-31 172 7t188-4" fill="none" stroke="#d7f7ff" stroke-width="12" opacity=".8"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(53 86) rotate(-5 86 180)">
+      <path d="M58 25h58v34h16v30H42V59h16z" fill="#ddd" stroke="#a5a5a5" stroke-width="4"/>
+      <rect x="34" y="83" width="104" height="294" rx="19" fill="url(#bottle)" stroke="#850018" stroke-width="5"/>
+      <path d="M44 106h16v239H44z" fill="#ff8791" opacity=".45"/>
+      <path d="M39 172h94v110H39z" fill="url(#gold)"/>
+      <path d="M39 172h94v22H39z" fill="#fff3d4"/>
+      <text x="86" y="190" fill="#b60027" font-family="Georgia,serif" font-size="11" font-weight="bold" text-anchor="middle">DOUBLE RICH</text>
+      <text x="86" y="224" fill="#b00020" font-family="Georgia,serif" font-size="18" font-weight="bold" text-anchor="middle">DOUBLE</text>
+      <text x="86" y="246" fill="#b00020" font-family="Georgia,serif" font-size="18" font-weight="bold" text-anchor="middle">RICH</text>
+      <text x="86" y="266" fill="#6c3a21" font-family="Arial,sans-serif" font-size="8" text-anchor="middle">DƯỠNG TÓC MỀM MƯỢT</text>
+      <circle cx="86" cy="315" r="18" fill="#fff1bd" opacity=".9"/>
+      <text x="86" y="319" fill="#bc1625" font-family="Arial,sans-serif" font-size="9" font-weight="bold" text-anchor="middle">200 ml</text>
+    </g>
+    <g transform="translate(179 58) rotate(5 75 190)">
+      <path d="M53 28h55v36h15v29H42V64h11z" fill="#e6e6e6" stroke="#aaa" stroke-width="4"/>
+      <rect x="30" y="88" width="105" height="310" rx="20" fill="url(#bottle)" stroke="#850018" stroke-width="5"/>
+      <path d="M40 111h17v253H40z" fill="#ff8791" opacity=".45"/>
+      <path d="M35 184h95v113H35z" fill="url(#gold)"/>
+      <path d="M35 184h95v22H35z" fill="#fff3d4"/>
+      <text x="82" y="202" fill="#b60027" font-family="Georgia,serif" font-size="11" font-weight="bold" text-anchor="middle">DOUBLE RICH</text>
+      <text x="82" y="238" fill="#b00020" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle">DOUBLE</text>
+      <text x="82" y="261" fill="#b00020" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle">RICH</text>
+      <text x="82" y="282" fill="#6c3a21" font-family="Arial,sans-serif" font-size="8" text-anchor="middle">DƯỠNG TÓC MỀM MƯỢT</text>
+      <circle cx="82" cy="338" r="19" fill="#fff1bd" opacity=".9"/>
+      <text x="82" y="342" fill="#bc1625" font-family="Arial,sans-serif" font-size="9" font-weight="bold" text-anchor="middle">400 ml</text>
+    </g>
+  </g>
+  <path d="M20 488q61-17 115 2m64-6q66-18 134 0" fill="none" stroke="#fff" stroke-width="7" opacity=".8"/>
+</svg>
