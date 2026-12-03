@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Đà Nẵng bên sông Hàn về đêm</title>
+  <desc id="desc">Minh họa thành phố Đà Nẵng với những tòa nhà cao tầng, ánh đèn và sông Hàn.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#101b2c"/>
+      <stop offset=".72" stop-color="#33465b"/>
+      <stop offset="1" stop-color="#e08b58"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#182b3c"/>
+      <stop offset="1" stop-color="#07131f"/>
+    </linearGradient>
+    <linearGradient id="reflection" x2="0" y2="1">
+      <stop stop-color="#f9b85f" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f9b85f" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="windows" width="19" height="22" patternUnits="userSpaceOnUse">
+      <rect x="5" y="6" width="5" height="8" fill="#ffd982" opacity=".8"/>
+      <rect x="13" y="6" width="3" height="8" fill="#9fe4f1" opacity=".65"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="500" fill="url(#sky)"/>
+  <g fill="#f2eee0" opacity=".75">
+    <circle cx="94" cy="69" r="1.5"/><circle cx="202" cy="102" r="1"/><circle cx="355" cy="55" r="1.4"/>
+    <circle cx="505" cy="91" r="1"/><circle cx="752" cy="54" r="1.3"/><circle cx="1044" cy="87" r="1"/>
+  </g>
+  <path d="M0 318h55v-33h31v22h29v-57h44v55h22v-79h57v78h19v-109h53v108h19v-75h28v72h21v-91h50v97h20v-61h24v63h19v-128h56v126h21v-92h31v94h19v-72h28v77h24v-119h50v116h25v-82h30v83h27v-105h48v105h25v-71h30v73h29v-47h34v48h37v-68h47v72h34v-46h43v67h31v-29h28v30h28v-49h40v52h36v-28h39v42H0z" fill="#172536"/>
+  <g opacity=".95">
+    <path d="M282 318V179h54v139zm-80 0V221h45v97zm184 0V210h48v108zm86 0V157h60v161zm89 0V203h50v115zm78 0V137h61v181zm88 0V188h47v130zm84 0V167h55v151zm93 0V218h48v100zm82 0V174h52v144z" fill="#233448"/>
+    <path d="M282 318V179h54v139zm-80 0V221h45v97zm184 0V210h48v108zm86 0V157h60v161zm89 0V203h50v115zm78 0V137h61v181zm88 0V188h47v130zm84 0V167h55v151zm93 0V218h48v100zm82 0V174h52v144z" fill="url(#windows)"/>
+    <path d="M351 318V191h13v127m266 0V150h16v168m146 0V179h13v139m169 0V181h15v137" fill="#a8d7e5" opacity=".35"/>
+  </g>
+  <path d="M0 319h1200v181H0z" fill="url(#water)"/>
+  <path d="M45 323h1120" stroke="#f5c27c" stroke-width="3" opacity=".75"/>
+  <g fill="url(#reflection)" opacity=".55">
+    <path d="M310 324h12l-18 126h-26zM473 324h16l8 157h-27zM680 324h19l-15 145h-24zM849 324h13l23 119h-21zM1030 324h16l5 166h-22z"/>
+  </g>
+  <g fill="#f8d48d" opacity=".9">
+    <path d="M22 333h5v2h-5zm35 7h8v2h-8zm103-14h7v2h-7zm246 9h6v2h-6zm130-6h10v2h-10zm310 11h7v2h-7zm160-12h8v2h-8zm117 18h6v2h-6z"/>
+  </g>
+  <path d="M0 414q110-15 220 0t220 0 220 0 220 0 220 0 220 0 220 0v86H0z" fill="#07111c" opacity=".35"/>
+  <g fill="#080e15">
+    <path d="M95 374h115l-20 13h-80zM395 390h138l-24 13H420zM815 375h102l-18 12h-66z"/>
+    <path d="M112 373l17-14 3 14zm326 16 15-17 3 17zm411-15 13-13 3 13z"/>
+  </g>
+  <g stroke="#f7c96f" stroke-width="2" opacity=".7">
+    <path d="M22 350h96M250 357h75M566 350h80M935 359h62M1090 349h90"/>
+  </g>
+</svg>
