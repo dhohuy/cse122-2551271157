@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ với chúng tôi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            min-height: 100vh;
+            align-items: center;
+            justify-content: center;
+            padding: 32px 18px;
+            background-color: #EDF2FA;
+            color: #26364B;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .the-form {
+            width: 100%;
+            max-width: 660px;
+            overflow: hidden;
+            border-radius: 12px;
+            background-color: #FFFFFF;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+        }
+
+        .the-form > header {
+            padding: 20px 26px;
+            background-color: #0F766E;
+            color: #FFFFFF;
+        }
+
+        .the-form > header h1 {
+            margin-bottom: 2px;
+            font-size: 24px;
+        }
+
+        .the-form > header p {
+            color: #E6FFFB;
+        }
+
+        form {
+            padding: 22px 26px 26px;
+        }
+
+        .dong-2-cot {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .truong-form {
+            display: flex;
+            min-width: 0;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .truong-form label {
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            min-height: 40px;
+            padding: 9px 11px;
+            border: 1px solid #CBD8E8;
+            border-radius: 6px;
+            background-color: #FFFFFF;
+            color: #202A36;
+            font: inherit;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #0F766E;
+            outline: 3px solid rgba(15, 118, 110, 0.16);
+        }
+
+        textarea {
+            min-height: 112px;
+            resize: vertical;
+        }
+
+        .truong-rong {
+            grid-column: 1 / -1;
+        }
+
+        .dong-dong-y {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+        }
+
+        .dong-dong-y input {
+            width: 16px;
+            height: 16px;
+            accent-color: #0F766E;
+        }
+
+        .dong-dong-y label {
+            cursor: pointer;
+        }
+
+        .nhom-nut {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        button {
+            min-height: 42px;
+            padding: 9px 20px;
+            border: none;
+            border-radius: 7px;
+            font: inherit;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        button[type="submit"] {
+            background-color: #0F766E;
+            color: #FFFFFF;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #0B625C;
+        }
+
+        button[type="reset"] {
+            background-color: #E2E8F0;
+            color: #334155;
+        }
+
+        button[type="reset"]:hover {
+            background-color: #CBD5E1;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                align-items: flex-start;
+                padding: 18px 12px;
+            }
+
+            .the-form > header,
+            form {
+                padding-right: 18px;
+                padding-left: 18px;
+            }
+
+            .dong-2-cot {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .truong-rong {
+                grid-column: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="the-form">
+        <header>
+            <h1>Liên hệ với chúng tôi</h1>
+            <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+        </header>
+
+        <form action="#" method="get">
+            <div class="dong-2-cot">
+                <div class="truong-form">
+                    <label for="ho-ten">Họ và tên</label>
+                    <input id="ho-ten" name="ho-ten" type="text" autocomplete="name" required>
+                </div>
+
+                <div class="truong-form">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+
+                <div class="truong-form">
+                    <label for="dien-thoai">Số điện thoại</label>
+                    <input id="dien-thoai" name="dien-thoai" type="tel" autocomplete="tel">
+                </div>
+
+                <div class="truong-form">
+                    <label for="chu-de">Chủ đề</label>
+                    <select id="chu-de" name="chu-de">
+                        <option value="khoa-hoc">Hỏi về khóa học</option>
+                        <option value="ho-tro">Hỗ trợ kỹ thuật</option>
+                        <option value="khac">Khác</option>
+                    </select>
+                </div>
+
+                <div class="truong-form truong-rong">
+                    <label for="noi-dung">Nội dung</label>
+                    <textarea id="noi-dung" name="noi-dung" rows="4" required></textarea>
+                </div>
+
+                <div class="dong-dong-y truong-rong">
+                    <input id="dong-y" name="dong-y" type="checkbox" required>
+                    <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
+                </div>
+
+                <div class="nhom-nut truong-rong">
+                    <button type="submit">Gửi liên hệ</button>
+                    <button type="reset">Nhập lại</button>
+                </div>
+            </div>
+        </form>
+    </main>
+
+</body>
+</html>

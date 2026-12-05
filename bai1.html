@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 01 - Trang thơ Bốn Mùa</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+            background-color: #ffffff;
+            font-family: Cambria, "Times New Roman", Times, serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 640px;
+            height: fit-content;
+            padding: 24px;
+            background-color: #FFFDE7;
+            border: 1px solid #9E9E9E;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            padding: 6px 0;
+            background-color: #FFD9E6;
+            color: #D40000;
+            font-size: 26px;
+        }
+
+        .kho-xanh {
+            color: #0033CC;
+            font-size: 16px;
+            font-style: italic;
+            line-height: 1.75;
+        }
+
+        .kho-do {
+            color: #D40000;
+            font-size: 16px;
+            font-style: italic;
+            line-height: 1.75;
+        }
+
+        hr {
+            width: 55%;
+            margin: 16px auto;
+            border: none;
+            border-top: 1px solid #0033CC;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 12px;
+            }
+
+            .container {
+                padding: 18px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            .kho-xanh,
+            .kho-do {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <article class="container">
+        <h1>BỐN MÙA</h1>
+
+        <p class="kho-xanh">
+            Xuân về hoa nở khắp trời<br>
+            Hạ sang nắng cháy rạng ngời phố quen<br>
+            Thu về lá rụng bên thềm
+        </p>
+
+        <hr>
+
+        <p class="kho-do">
+            Đông sang gió lạnh bên em đợi chờ<br>
+            Bốn mùa là bốn giấc mơ<br>
+            Thời gian đi mãi ta chờ đợi ai
+        </p>
+
+        <hr>
+
+        <p class="kho-xanh">
+            Một năm rồi lại một năm<br>
+            Vẫn còn câu hát thi thầm quê hương<br>
+            Chờ xuân nắng mới soi đường
+        </p>
+    </article>
+
+</body>
+</html>

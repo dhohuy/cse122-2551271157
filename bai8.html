@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ai? Cái gì? Ở đâu? — Cổng thông tin chuyên mục</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            padding: 32px 20px;
+            background-color: #EAF0F7;
+            color: #242A31;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            line-height: 1.55;
+        }
+
+        .portal {
+            max-width: 980px;
+            margin: 0 auto;
+            background-color: #FFFFFF;
+            box-shadow: 0 4px 20px rgba(30, 55, 80, 0.13);
+        }
+
+        .site-header {
+            padding: 16px 22px;
+            border-bottom: 2px solid #1668C1;
+        }
+
+        .site-header h1 {
+            color: #1668C1;
+            font-size: 26px;
+            font-weight: 700;
+        }
+
+        .page-layout {
+            display: grid;
+            grid-template-columns: 210px minmax(0, 1fr);
+        }
+
+        .sidebar {
+            padding: 18px 16px;
+            background-color: #F3F8FE;
+            border-right: 1px solid #DCE8F5;
+        }
+
+        .sidebar h2 {
+            margin-bottom: 8px;
+            color: #687889;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 5px 0;
+            color: #1668C1;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .sidebar a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            min-width: 0;
+            padding: 20px 22px 26px;
+        }
+
+        .category {
+            margin-bottom: 22px;
+            scroll-margin-top: 16px;
+        }
+
+        .category:last-child {
+            margin-bottom: 0;
+        }
+
+        .category > h2 {
+            margin-bottom: 10px;
+            padding: 7px 14px;
+            border-radius: 3px;
+            background-color: #1668C1;
+            color: #FFFFFF;
+            font-size: 15px;
+            font-weight: 400;
+        }
+
+        .story {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 18px;
+            padding: 12px 0;
+            border-bottom: 1px solid #E8EEF5;
+        }
+
+        .story:last-of-type {
+            border-bottom: none;
+        }
+
+        .story-copy {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .story h3 {
+            margin-bottom: 5px;
+            color: #1668C1;
+            font-size: 14.5px;
+            font-weight: 700;
+        }
+
+        .story p {
+            color: #242A31;
+            font-size: 13.5px;
+            line-height: 1.55;
+        }
+
+        .story img {
+            display: block;
+            flex: 0 0 140px;
+            width: 140px;
+            height: 112px;
+            border-radius: 4px;
+        }
+
+        .story-img-contain {
+            object-fit: contain;
+            background-color: #FFFFFF;
+        }
+
+        .story-img-cover {
+            object-fit: cover;
+        }
+
+        .category-footer {
+            margin-top: 4px;
+            text-align: right;
+        }
+
+        .back-to-top {
+            display: inline-block;
+            color: #1668C1;
+            font-size: 12.5px;
+            text-decoration: none;
+        }
+
+        .back-to-top:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 12px;
+            }
+
+            .page-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 4px 16px;
+                padding: 12px 16px;
+                border-right: none;
+                border-bottom: 1px solid #DCE8F5;
+            }
+
+            .sidebar h2 {
+                flex-basis: 100%;
+            }
+
+            .content {
+                padding: 14px;
+            }
+        }
+    </style>
+</head>
+<body id="top">
+
+    <div class="portal">
+        <header class="site-header">
+            <h1>Ai? Cái gì? Ở đâu? ...</h1>
+        </header>
+
+        <div class="page-layout">
+            <nav class="sidebar" aria-label="Chuyên mục">
+                <h2>Chuyên mục</h2>
+                <a href="#tinh-yeu">Tình yêu và gia đình</a>
+                <a href="#suc-khoe">Sức khỏe</a>
+                <a href="#du-lich">Du lịch</a>
+                <a href="#am-thuc">Ẩm thực</a>
+                <a href="#am-nhac">Âm nhạc</a>
+            </nav>
+
+            <main class="content">
+                <section class="category" id="tinh-yeu">
+                    <h2>Tình yêu và gia đình</h2>
+
+                    <article class="story">
+                        <div class="story-copy">
+                            <h3>Trầu cau</h3>
+                            <p>Tình yêu là gì? Là ta yêu một người mỗi ngày trong một năm. Mỗi năm trong một đời người...</p>
+                        </div>
+                        <img src="Anh/Bai08/traucau.jpg" alt="Đĩa trầu cau truyền thống" class="story-img-contain">
+                    </article>
+
+                    <article class="story">
+                        <div class="story-copy">
+                            <h3>Xây dựng hạnh phúc gia đình qua những bữa cơm hàng ngày</h3>
+                            <p>Nói đến hạnh phúc gia đình chúng ta thường mô tả bằng những thứ thật đẹp đẽ và được thể hiện qua những giá trị đạo đức đáng trân trọng...</p>
+                        </div>
+                        <img src="Anh/Bai08/comtrua.jpg" alt="Mâm cơm gia đình ấm cúng" class="story-img-cover">
+                    </article>
+
+                    <div class="category-footer">
+                        <a class="back-to-top" href="#top">Về đầu trang</a>
+                    </div>
+                </section>
+
+                <section class="category" id="suc-khoe">
+                    <h2>Sức khỏe</h2>
+
+                    <article class="story">
+                        <div class="story-copy">
+                            <h3>10 lời khuyên trong dinh dưỡng</h3>
+                            <p>Cơ thể chúng ta cần nhiều chất dinh dưỡng từ nhiều nguồn lương thực khác nhau...</p>
+                        </div>
+                        <img src="Anh/Bai08/Suc_khoe_03.jpg" alt="Cà chua và rau xanh tươi" class="story-img-contain">
+                    </article>
+
+                    <article class="story">
+                        <div class="story-copy">
+                            <h3>Làm sao để bỏ thuốc lá?</h3>
+                            <p>Sức khỏe của chính bạn. Không hút thuốc lá tức là giảm thiểu đáng kể rủi ro mắc các loại bệnh ung thư...</p>
+                        </div>
+                        <img src="Anh/Bai08/nosmoke.jpg" alt="Biểu tượng không hút thuốc lá" class="story-img-contain">
+                    </article>
+
+                    <div class="category-footer">
+                        <a class="back-to-top" href="#top">Về đầu trang</a>
+                    </div>
+                </section>
+
+                <section class="category" id="am-thuc">
+                    <h2>Ẩm thực</h2>
+
+                    <article class="story">
+                        <div class="story-copy">
+                            <h3>Các món ăn dân dã</h3>
+                            <p>Các món ăn mới trong tuần · Chuyên mục dạy nấu ăn · Món ngon Hà Nội · Các món ăn dân dã ở miền Tây.</p>
+                        </div>
+                        <img src="Anh/Bai08/Am_thuc.jpg" alt="Nồi lẩu dân dã với rau tươi và tôm" class="story-img-cover">
+                    </article>
+
+                    <div class="category-footer">
+                        <a class="back-to-top" href="#top">Về đầu trang</a>
+                    </div>
+                </section>
+
+                <section class="category" id="am-nhac">
+                    <h2>Âm nhạc</h2>
+
+                    <article class="story">
+                        <div class="story-copy">
+                            <h3>Nhạc thiếu nhi</h3>
+                            <p>Nắng sân trường · Mẹ yêu không nào · Ba bà đi bán lợn con.</p>
+                        </div>
+                        <img src="Anh/Bai08/nhac_thieu_nhi.jpg" alt="Minh họa nhạc thiếu nhi vui nhộn" class="story-img-contain">
+                    </article>
+
+                    <article class="story">
+                        <div class="story-copy">
+                            <h3>Dân ca</h3>
+                            <p>Bèo dạt mây trôi · Mười thương · Lý cây bông.</p>
+                        </div>
+                        <img src="Anh/Bai08/Nhac_dan_ca.jpg" alt="Biểu tượng khóa son dân ca" class="story-img-contain">
+                    </article>
+
+                    <div class="category-footer">
+                        <a class="back-to-top" href="#top">Về đầu trang</a>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>
