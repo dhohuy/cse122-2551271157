@@ -1,73 +1,81 @@
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  padding: 32px 20px;
-  color: #202124;
-  background: #fff;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 16px;
-  line-height: 1.65;
+    margin: 0;
+    padding: 32px 20px;
+    background-color: #ffffff;
+    color: #202124;
+    font-family: Cambria, "Times New Roman", Times, serif;
+    font-size: 16px;
+    line-height: 1.65;
 }
 
-.article {
-  width: min(100%, 720px);
-  margin: 0 auto;
+.bai-viet {
+    max-width: 720px;
+    margin: 0 auto;
 }
 
 h1 {
-  margin: 0 0 12px;
-  color: #1565c0;
-  font-size: 26px;
-  line-height: 1.05;
-  text-align: center;
-  text-transform: uppercase;
+    margin: 0 0 14px;
+    color: #1565C0;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    text-transform: uppercase;
 }
 
 h1 span {
-  display: block;
-  margin-top: 3px;
-  font-size: 0.7em;
+    display: block;
+    margin-top: 2px;
+    font-size: 0.7em;
 }
 
 .anh-banner {
-  display: block;
-  width: 100%;
-  max-height: 280px;
-  margin: 16px 0 10px;
-  border-radius: 8px;
-  object-fit: cover;
+    display: block;
+    width: 100%;
+    max-height: 280px;
+    margin: 16px 0;
+    border-radius: 8px;
+    object-fit: cover;
 }
 
 p {
-  margin: 10px 0 14px;
-  text-align: justify;
+    margin: 12px 0 14px;
+    text-align: justify;
 }
 
 p::first-letter {
-  float: left;
-  padding: 0.1rem 0.35rem 0 0;
-  color: #c62828;
-  font-size: 3rem;
-  font-weight: 700;
-  line-height: 0.85;
+    float: left;
+    padding: 0.1rem 0.35rem 0 0;
+    color: #C62828;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 0.85;
 }
 
 .thanh-tieu-de-phu {
-  padding: 3px 10px;
-  color: #fff;
-  background: #1565c0;
-  text-align: right;
+    clear: both;
+    margin: 14px 0;
+    padding: 4px 12px;
+    background-color: #1565C0;
+    color: #ffffff;
+    font-size: 14.5px;
+    text-align: right;
 }
 
-@media (max-width: 480px) {
-  body {
-    padding: 24px 16px;
-  }
+@media (max-width: 560px) {
+    body {
+        padding: 20px 14px;
+    }
 
-  .anh-banner {
-    max-height: 220px;
-  }
+    h1 {
+        font-size: 22px;
+    }
+
+    .anh-banner {
+        max-height: 210px;
+    }
 }
