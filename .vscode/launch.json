@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Mở file HTML hiện tại bằng Edge",
+            "type": "msedge",
+            "request": "launch",
+            "file": "${file}",
+            "runtimeExechram Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+            "userDataDir": true,
+            "env": {
+                "__COMPAT_LAYER": ""
+            },
+            "runtimeArgs": [
+                "--do-not-de-elevate",
+                "--edge-skip-compat-layer-relaunch",
+                "--inprivate",
+                "--no-first-run",
+                "--no-default-browser-check",
+                "--disable-sync"
+            ],
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
