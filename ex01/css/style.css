@@ -1,27 +1,40 @@
 :root {
-    --nen-trang: #FFFFFF;
-    --nen-khung: #FFFDE7;
-    --vien-khung: #9E9E9E;
-    --mau-do: #D40000;
-    --nen-tieu-de: #FFD9E6;
-    --mau-xanh: #0033CC;
-    --chu-phu: #64748B;
+    color-scheme: light dark;
+    --color-bg: #FFFFFF;
+    --color-card-bg: #FFFDE7;
+    --color-card-border: #9E9E9E;
+    --color-red: #D40000;
+    --color-title-bg: #FFD9E6;
+    --color-blue: #0033CC;
+    --color-muted: #64748B;
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --nen-trang: #0F172A;
-        --nen-khung: #1E293B;
-        --vien-khung: #475569;
-        --mau-do: #FCA5A5;
-        --nen-tieu-de: #4C1D3D;
-        --mau-xanh: #93C5FD;
-        --chu-phu: #94A3B8;
+        --color-bg: #0F172A;
+        --color-card-bg: #1E293B;
+        --color-card-border: #475569;
+        --color-red: #FCA5A5;
+        --color-title-bg: #4C1D3D;
+        --color-blue: #93C5FD;
+        --color-muted: #94A3B8;
     }
 }
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
+}
+
+h1,
+p {
+    margin: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
 }
 
 body {
@@ -31,12 +44,12 @@ body {
     min-height: 100vh;
     margin: 0;
     padding: 36px 20px;
-    background-color: var(--nen-trang);
+    background-color: var(--color-bg);
     font-family: Cambria, "Times New Roman", Times, serif;
     font-size: 16px;
 }
 
-.trang-tho {
+.poem-page {
     width: 100%;
     max-width: 640px;
 }
@@ -44,58 +57,59 @@ body {
 .khung-tho {
     width: 100%;
     padding: 24px;
-    background-color: var(--nen-khung);
-    border: 1px solid var(--vien-khung);
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
     text-align: center;
 }
 
 .khung-tho h1 {
-    margin: 0 0 20px;
+    margin-bottom: 20px;
     padding: 6px 0;
-    background-color: var(--nen-tieu-de);
-    color: var(--mau-do);
+    background-color: var(--color-title-bg);
+    color: var(--color-red);
     font-size: 26px;
     font-weight: 700;
     text-transform: uppercase;
 }
 
 .kho {
-    margin: 0;
     font-style: italic;
     line-height: 1.7;
 }
 
 .xanh {
-    color: var(--mau-xanh);
+    color: var(--color-blue);
 }
 
 .do {
-    color: var(--mau-do);
+    color: var(--color-red);
 }
 
-hr {
-    width: 55%;
+/* 352px = exact 55% of the 640px outer frame; caps at 60% on narrow viewports */
+.poem-divider {
+    width: min(352px, 60%);
     margin: 16px auto;
     border: none;
-    border-top: 1px solid var(--mau-xanh);
+    border-top: 1px solid var(--color-blue);
 }
 
-.chan-trang {
+.site-footer {
     margin-top: 14px;
-    color: var(--chu-phu);
+    color: var(--color-muted);
     font-family: Arial, Helvetica, sans-serif;
     font-size: 12.5px;
     text-align: center;
 }
 
-.chan-trang a {
-    color: var(--mau-xanh);
+.site-footer a {
+    color: var(--color-blue);
     text-decoration: none;
 }
 
-.chan-trang a:hover,
-.chan-trang a:focus-visible {
+.site-footer a:hover,
+.site-footer a:focus-visible {
     text-decoration: underline;
+    outline-offset: 2px;
 }
 
 @media (max-width: 560px) {
