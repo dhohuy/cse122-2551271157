@@ -1,7 +1,7 @@
 # Bài 04 — Trang giới thiệu thành phố Đà Nẵng
 
 ## Description
-Trang giới thiệu **Đà Nẵng – Thành phố đáng sống** với tiêu đề 2 dòng dùng `<h1>` kết hợp `<span>`, ảnh banner toàn cảnh sông Hàn về đêm (`object-fit: cover`, bo góc `8px`), chữ cái đầu rơi (Drop Cap) màu đỏ (`#C62828`) bằng `p::first-letter` và thanh tiêu đề phụ nền xanh (`#1565C0`) căn lề phải. Bài làm chuẩn HTML5 ngữ nghĩa, tập trung bảng màu trong `:root`, responsive và hỗ trợ Dark Mode (`prefers-color-scheme: dark`).
+Trang web giới thiệu **Đà Nẵng — Thành phố đáng sống** gồm tiêu đề 2 dòng in hoa căn giữa, ảnh banner toàn chiều rộng bo góc `8px` (`images/da-nang.jpg`) kèm hiệu ứng phóng nhẹ bằng `transform`, chữ cái đầu rơi (drop cap) màu đỏ có phạm vi rõ ràng (`.lead-paragraph::first-letter`), và dải tiêu đề phụ căn phải bằng Flexbox. Bài làm dùng thẻ ngữ nghĩa HTML5 (`<header>`, `<article>`, `<h2>`, `<footer>`), lớp CSS tiếng Anh, biến `:root` và hỗ trợ chế độ tối (`prefers-color-scheme: dark`).
 
 ## Structure
 ```text
@@ -14,15 +14,18 @@ ex04/
     └── da-nang.jpg
 ```
 
+## Installation
+```bash
+git clone https://github.com/dhohuy/cse122-2551271157.git
+cd cse122-2551271157
+```
+
 ## Usage
-1. Clone repository:
-   ```bash
-   git clone https://github.com/dhohuy/cse122-2551271157.git
-   ```
-2. Mở tệp `ex04/index.html` trực tiếp bằng trình duyệt hoặc qua Live Server trong VS Code.
+1. Mở tệp `ex04/index.html` trực tiếp bằng trình duyệt (Microsoft Edge / Google Chrome).
+2. Di chuột vào ảnh banner hoặc dải tiêu đề phụ để xem hiệu ứng `transform`, hoặc chuyển chế độ sáng/tối của trình duyệt.
 
 ## Screenshot
-![Giao diện Bài 04 — Đà Nẵng Thành phố đáng sống](../docs/screenshots/ex04.png)
+![Giao diện Bài 04 — Trang giới thiệu thành phố Đà Nẵng](../docs/screenshots/ex04.png)
 
 ## Author / Contact
 - **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản (Trường Đại học Thủy lợi)
