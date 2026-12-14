@@ -1,4 +1,5 @@
 :root {
+    color-scheme: light dark;
     --color-bg: #FFFFFF;
     --color-text: #222222;
     --color-primary: #C2185B;
@@ -18,7 +19,9 @@
     }
 }
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
@@ -32,12 +35,12 @@ body {
     line-height: 1.6;
 }
 
-.khung-gioi-thieu {
+.company-profile {
     max-width: 720px;
     margin: 0 auto;
 }
 
-h1 {
+.profile-header h1 {
     margin: 0 0 22px;
     color: var(--color-primary);
     font-size: 26px;
@@ -46,27 +49,31 @@ h1 {
     text-align: center;
 }
 
-.bo-cuc-2-cot {
+.two-columns {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
     align-items: start;
 }
 
-.cot-anh {
+.image-column {
     display: flex;
     justify-content: center;
     padding-top: 12px;
 }
 
-.cot-anh img {
+.image-column img {
     display: block;
     width: 100%;
     max-width: 195px;
     height: auto;
 }
 
-.nhan-muc {
+.content-column {
+    min-width: 0;
+}
+
+.section-label {
     display: inline-block;
     margin: 0 0 10px;
     padding: 4px 10px;
@@ -77,25 +84,36 @@ h1 {
     line-height: 1.4;
 }
 
-ul {
+.square-list,
+.circle-list {
     margin: 0 0 18px;
     padding-left: 22px;
     line-height: 1.9;
 }
 
-.ds-vuong {
+.square-list {
     list-style-type: square;
 }
 
-.ds-tron {
+.circle-list {
     list-style-type: circle;
 }
 
-.ban-quyen {
+.copyright {
     margin-top: 16px;
     color: var(--color-copyright);
     text-align: center;
     text-decoration: underline;
+}
+
+.copyright a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.copyright a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
 }
 
 @media (max-width: 580px) {
@@ -103,16 +121,16 @@ ul {
         padding: 24px 16px;
     }
 
-    .bo-cuc-2-cot {
+    .two-columns {
         grid-template-columns: 1fr;
         gap: 16px;
     }
 
-    .cot-anh {
+    .image-column {
         padding-top: 0;
     }
 
-    .cot-anh img {
+    .image-column img {
         max-width: 165px;
     }
 }
