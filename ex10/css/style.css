@@ -1,4 +1,5 @@
 :root {
+    color-scheme: light dark;
     --color-bg: #EDF2FA;
     --color-surface: #FFFFFF;
     --color-text: #26364B;
@@ -9,7 +10,8 @@
     --color-input-bg: #FFFFFF;
     --color-input-text: #202A36;
     --color-input-border: #CBD8E8;
-    --color-focus-ring: rgba(15, 118, 110, 0.16);
+    --color-invalid: #DC2626;
+    --color-focus-ring: rgba(15, 118, 110, 0.24);
     --color-reset-bg: #E2E8F0;
     --color-reset-hover: #CBD5E1;
     --color-reset-text: #334155;
@@ -29,7 +31,8 @@
         --color-input-bg: #0F172A;
         --color-input-text: #F1F5F9;
         --color-input-border: #334155;
-        --color-focus-ring: rgba(20, 184, 166, 0.28);
+        --color-invalid: #F87171;
+        --color-focus-ring: rgba(20, 184, 166, 0.35);
         --color-reset-bg: #334155;
         --color-reset-hover: #475569;
         --color-reset-text: #E2E8F0;
@@ -38,7 +41,9 @@
     }
 }
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
@@ -56,12 +61,12 @@ body {
     line-height: 1.5;
 }
 
-.khung-trang {
+.page-wrapper {
     width: 100%;
     max-width: 660px;
 }
 
-.the-form {
+.contact-card {
     width: 100%;
     overflow: hidden;
     border-radius: 12px;
@@ -69,49 +74,49 @@ body {
     box-shadow: var(--shadow-card);
 }
 
-.the-form > header {
+.card-header {
     padding: 20px 26px;
     background-color: var(--color-primary);
     color: var(--color-on-primary);
 }
 
-.the-form > header h1 {
+.card-header h1 {
     margin: 0 0 2px;
     font-size: 24px;
 }
 
-.the-form > header p {
+.card-header p {
     margin: 0;
     color: var(--color-header-sub);
 }
 
-form {
+.contact-form {
     padding: 22px 26px 26px;
 }
 
-.dong-2-cot {
+.form-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
 }
 
-.truong-form {
+.form-field {
     display: flex;
     min-width: 0;
     flex-direction: column;
     gap: 5px;
 }
 
-.truong-form label {
+.form-field label {
     font-size: 14px;
     font-weight: 700;
 }
 
-input[type="text"],
-input[type="email"],
-input[type="tel"],
-select,
-textarea {
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form select,
+.contact-form textarea {
     width: 100%;
     min-height: 40px;
     padding: 9px 11px;
@@ -122,45 +127,52 @@ textarea {
     font: inherit;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible {
     border-color: var(--color-primary);
     outline: 3px solid var(--color-focus-ring);
+    outline-offset: 1px;
 }
 
-textarea {
+.contact-form input:user-invalid,
+.contact-form textarea:user-invalid {
+    border-color: var(--color-invalid);
+}
+
+.contact-form textarea {
     min-height: 112px;
     resize: vertical;
 }
 
-.truong-rong {
+.field-full {
     grid-column: 1 / -1;
 }
 
-.dong-dong-y {
+.consent-row {
     display: flex;
     align-items: center;
     gap: 9px;
 }
 
-.dong-dong-y input {
+.consent-row input {
     width: 16px;
     height: 16px;
     accent-color: var(--color-primary);
 }
 
-.dong-dong-y label {
+.consent-row label {
     cursor: pointer;
 }
 
-.nhom-nut {
+.button-group {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
 }
 
-button {
+.btn-submit,
+.btn-reset {
     min-height: 42px;
     padding: 9px 20px;
     border: none;
@@ -170,39 +182,46 @@ button {
     cursor: pointer;
 }
 
-button[type="submit"] {
+.btn-submit:focus-visible,
+.btn-reset:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.btn-submit {
     background-color: var(--color-primary);
     color: var(--color-on-primary);
 }
 
-button[type="submit"]:hover {
+.btn-submit:hover {
     background-color: var(--color-primary-hover);
 }
 
-button[type="reset"] {
+.btn-reset {
     background-color: var(--color-reset-bg);
     color: var(--color-reset-text);
 }
 
-button[type="reset"]:hover {
+.btn-reset:hover {
     background-color: var(--color-reset-hover);
 }
 
-.chan-trang {
+.site-footer {
     margin-top: 14px;
     color: var(--color-muted);
     font-size: 12.5px;
     text-align: center;
 }
 
-.chan-trang a {
+.site-footer a {
     color: var(--color-primary);
     text-decoration: none;
 }
 
-.chan-trang a:hover,
-.chan-trang a:focus-visible {
+.site-footer a:hover,
+.site-footer a:focus-visible {
     text-decoration: underline;
+    outline-offset: 2px;
 }
 
 @media (max-width: 560px) {
@@ -211,18 +230,18 @@ button[type="reset"]:hover {
         padding: 18px 12px;
     }
 
-    .the-form > header,
-    form {
+    .card-header,
+    .contact-form {
         padding-right: 18px;
         padding-left: 18px;
     }
 
-    .dong-2-cot {
+    .form-grid {
         grid-template-columns: 1fr;
         gap: 14px;
     }
 
-    .truong-rong {
+    .field-full {
         grid-column: 1;
     }
 }
