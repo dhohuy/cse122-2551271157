@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Trang Đăng ký tài khoản kiểm tra dữ liệu biểu mẫu bằng JavaScript phía trình duyệt với biểu thức chính quy email và phản hồi trực quan tức thì.">
+    <meta property="og:title" content="Bài 17 — Kiểm tra dữ liệu biểu mẫu bằng JavaScript">
+    <meta property="og:description" content="Biểu mẫu đăng ký tài khoản với xác thực client-side tức thì bằng JavaScript và chế độ tối.">
+    <title>Bài 17 — Đăng ký tài khoản (Form Validation)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="register-page">
+        <form class="register-card" id="register-form" action="#" method="post" novalidate aria-labelledby="register-heading">
+            <header class="register-header">
+                <h1 id="register-heading">Đăng ký tài khoản</h1>
+                <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+            </header>
+
+            <div class="field-group">
+                <label for="full-name">Họ và tên</label>
+                <input id="full-name" name="full-name" type="text" placeholder="Nguyễn Văn An" autocomplete="name" enterkeyhint="next" aria-describedby="full-name-feedback" required>
+                <div class="feedback" id="full-name-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="field-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="email-feedback" required>
+                <div class="feedback" id="email-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="field-group">
+                <label for="password">Mật khẩu</label>
+                <input id="password" name="password" type="password" placeholder="Ít nhất 6 ký tự" autocomplete="new-password" enterkeyhint="next" aria-describedby="password-feedback" required>
+                <div class="feedback" id="password-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="field-group">
+                <label for="confirm-password">Xác nhận mật khẩu</label>
+                <input id="confirm-password" name="confirm-password" type="password" placeholder="Nhập lại mật khẩu" autocomplete="new-password" enterkeyhint="done" aria-describedby="confirm-password-feedback" required>
+                <div class="feedback" id="confirm-password-feedback" aria-live="polite"></div>
+            </div>
+
+            <button class="submit-btn" type="submit">Đăng ký</button>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+
+        <footer class="site-footer">
+            © 2026 CSE122 · 2551271157 · Trường Đại học Thủy lợi ·
+            <a href="https://github.com/dhohuy/cse122-2551271157" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
