@@ -1,0 +1,15 @@
+{
+  "name": "cse122-2551271157",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài tập thực hành môn CSE122 — Phát triển ứng dụng Web cơ bản (Trường Đại học Thủy lợi — TLU)",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dhohuy/cse122-2551271157.git"
+  },
+  "author": "dhohuy (2551271157) - TLU",
+  "license": "MIT"
+}
