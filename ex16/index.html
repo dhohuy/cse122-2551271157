@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Ứng dụng Quản lý danh sách việc cần làm (To-do List) bằng JavaScript hỗ trợ thêm mới, đánh dấu hoàn thành, xóa và đếm tự động việc còn lại.">
+    <meta property="og:title" content="Bài 16 — Ứng dụng Danh sách việc cần làm (To-do List)">
+    <meta property="og:description" content="Quản lý danh sách công việc bằng JavaScript với bộ đếm tự động và chế độ tối.">
+    <title>Bài 16 — Danh sách việc cần làm (To-do List)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="todo-page">
+        <article class="todo-app" aria-labelledby="todo-heading">
+            <header class="todo-header">
+                <h1 id="todo-heading">Danh sách việc cần làm</h1>
+                <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+            </header>
+
+            <form class="todo-form" id="todo-form" aria-label="Thêm công việc mới">
+                <label class="visually-hidden" for="todo-input">Nhập tên công việc mới</label>
+                <input id="todo-input" name="task" type="text" placeholder="Hoàn thành bài tập Lập trình Web" autocomplete="off" enterkeyhint="done" required>
+                <button class="add-btn" type="submit">Thêm</button>
+            </form>
+
+            <ul class="todo-list" id="todo-list" aria-label="Các công việc hiện có"></ul>
+
+            <div class="todo-summary" id="todo-summary" aria-live="polite">Còn 2 việc chưa hoàn thành</div>
+        </article>
+
+        <footer class="site-footer">
+            © 2026 CSE122 · 2551271157 · Trường Đại học Thủy lợi ·
+            <a href="https://github.com/dhohuy/cse122-2551271157" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
