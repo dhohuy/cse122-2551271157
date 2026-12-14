@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Ứng dụng In lịch tờ theo Ngày – Tháng – Năm hiển thị thứ trong tuần bằng Intl.DateTimeFormat, lời chào theo buổi và biểu mẫu tra cứu.">
+    <meta property="og:title" content="Bài 12 — Ứng dụng In lịch tờ theo Ngày – Tháng – Năm">
+    <meta property="og:description" content="Mô phỏng tờ lịch bloc truyền thống kết hợp tra cứu thứ trong tuần và lời chào theo giờ hệ thống.">
+    <title>Bài 12 — Ứng dụng In lịch tờ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="calendar-page">
+        <article class="calendar-card" aria-labelledby="calendar-heading">
+            <header class="visually-hidden">
+                <h1 id="calendar-heading">Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</h1>
+            </header>
+
+            <section class="calendar-leaf" id="calendar-result" aria-label="Tờ lịch bloc" aria-live="polite">
+                <div class="calendar-year" id="cal-year">2026</div>
+                <div class="calendar-month" id="cal-month">Tháng 12</div>
+                <div class="calendar-day" id="cal-day">24</div>
+                <div class="calendar-weekday" id="cal-weekday">Thứ Năm</div>
+            </section>
+
+            <p class="greeting-text" id="greeting-text">Chào buổi sáng!</p>
+
+            <form class="date-form" id="calendar-form" novalidate aria-label="Tra cứu ngày tháng năm">
+                <div class="field-group">
+                    <label for="input-day">Ngày</label>
+                    <input id="input-day" name="day" type="number" inputmode="numeric" min="1" max="31" value="24" required>
+                </div>
+
+                <div class="field-group">
+                    <label for="input-month">Tháng</label>
+                    <input id="input-month" name="month" type="number" inputmode="numeric" min="1" max="12" value="12" required>
+                </div>
+
+                <div class="field-group field-year">
+                    <label for="input-year">Năm</label>
+                    <input id="input-year" name="year" type="number" inputmode="numeric" min="1" max="9999" value="2026" required>
+                </div>
+
+                <button class="submit-btn" type="submit">In lịch</button>
+            </form>
+
+            <p class="form-error" id="form-error" role="alert" aria-live="assertive"></p>
+        </article>
+
+        <footer class="site-footer">
+            © 2026 CSE122 · 2551271157 · Trường Đại học Thủy lợi ·
+            <a href="https://github.com/dhohuy/cse122-2551271157" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
