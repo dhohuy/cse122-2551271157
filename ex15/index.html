@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Ứng dụng Máy tính bỏ túi đơn giản bằng HTML5, CSS Grid 4 cột và trình phân tích biểu thức toán học an toàn bằng JavaScript.">
+    <meta property="og:title" content="Bài 15 — Ứng dụng Máy tính bỏ túi đơn giản">
+    <meta property="og:description" content="Máy tính bỏ túi với màn hình LED xanh rêu, bàn phím lưới 4×5 và hỗ trợ phím cứng.">
+    <title>Bài 15 — Ứng dụng Máy tính bỏ túi đơn giản</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="calc-page">
+        <article class="calculator" aria-labelledby="calc-heading">
+            <header class="visually-hidden">
+                <h1 id="calc-heading">Ứng dụng Máy tính bỏ túi đơn giản</h1>
+            </header>
+
+            <section class="calc-screen" aria-label="Màn hình máy tính" aria-live="polite">
+                <div class="calc-expression" id="calc-expression">0</div>
+                <output class="calc-result" id="calc-result" for="calc-keypad">0</output>
+            </section>
+
+            <section class="calc-keypad" id="calc-keypad" aria-label="Bàn phím máy tính">
+                <button class="calc-btn btn-clear" type="button" data-action="clear" aria-label="Xóa tất cả">C</button>
+                <button class="calc-btn btn-operator" type="button" data-action="paren" aria-label="Dấu ngoặc đơn">( )</button>
+                <button class="calc-btn btn-operator" type="button" data-value="%" aria-label="Phần trăm hoặc chia lấy dư">%</button>
+                <button class="calc-btn btn-operator" type="button" data-value="÷" aria-label="Chia">÷</button>
+
+                <button class="calc-btn btn-number" type="button" data-value="7">7</button>
+                <button class="calc-btn btn-number" type="button" data-value="8">8</button>
+                <button class="calc-btn btn-number" type="button" data-value="9">9</button>
+                <button class="calc-btn btn-operator" type="button" data-value="×" aria-label="Nhân">×</button>
+
+                <button class="calc-btn btn-number" type="button" data-value="4">4</button>
+                <button class="calc-btn btn-number" type="button" data-value="5">5</button>
+                <button class="calc-btn btn-number" type="button" data-value="6">6</button>
+                <button class="calc-btn btn-operator" type="button" data-value="−" aria-label="Trừ">−</button>
+
+                <button class="calc-btn btn-number" type="button" data-value="1">1</button>
+                <button class="calc-btn btn-number" type="button" data-value="2">2</button>
+                <button class="calc-btn btn-number" type="button" data-value="3">3</button>
+                <button class="calc-btn btn-operator" type="button" data-value="+" aria-label="Cộng">+</button>
+
+                <button class="calc-btn btn-number btn-zero" type="button" data-value="0">0</button>
+                <button class="calc-btn btn-number" type="button" data-value="." aria-label="Dấu thập phân">.</button>
+                <button class="calc-btn btn-equals" type="button" data-action="equals" aria-label="Tính kết quả">=</button>
+            </section>
+        </article>
+
+        <footer class="site-footer">
+            © 2026 CSE122 · 2551271157 · Trường Đại học Thủy lợi ·
+            <a href="https://github.com/dhohuy/cse122-2551271157" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
