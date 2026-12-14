@@ -1,4 +1,5 @@
 :root {
+    color-scheme: light dark;
     --color-bg: #EDF0F3;
     --color-surface: #FFFFFF;
     --color-text: #242424;
@@ -26,7 +27,9 @@
     }
 }
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
@@ -40,27 +43,28 @@ body {
     line-height: 1.6;
 }
 
-.khung-km {
+.promo-card {
     max-width: 860px;
     margin: 0 auto;
     background-color: var(--color-surface);
     box-shadow: var(--shadow-card);
 }
 
-header {
+.promo-header {
     padding: 14px;
     background-color: var(--color-primary);
     color: var(--color-on-primary);
     text-align: center;
 }
 
-header h1 {
+.promo-header h1 {
     margin: 0;
     font-size: 20px;
     font-weight: 700;
 }
 
-.dai-phu {
+.promo-subheader {
+    margin: 0;
     padding: 7px;
     background-color: var(--color-accent-bg);
     color: var(--color-accent-text);
@@ -70,68 +74,68 @@ header h1 {
     text-transform: uppercase;
 }
 
-.than-noi-dung {
+.promo-body {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
     gap: 22px;
     padding: 20px 24px 24px;
 }
 
-.cot-trai,
-.cot-phai {
+.promo-col-left,
+.promo-col-right {
     min-width: 0;
 }
 
-.cot-trai::after {
+.promo-col-left::after {
     content: "";
     display: block;
     clear: both;
 }
 
-.vach-ngan {
+.promo-divider {
     width: 1px;
     background-color: var(--color-divider);
 }
 
-.anh-san-pham {
+.product-image {
     float: right;
+    display: block;
     width: 155px;
     max-width: 44%;
     height: auto;
     margin: 0 0 10px 14px;
-    display: block;
 }
 
-.nhan-muc {
+.section-heading {
     margin: 0 0 6px;
     color: var(--color-accent-text);
     font-size: 15px;
     font-weight: 700;
 }
 
-.nhan-muc::before {
+.section-heading::before {
     content: "□ ";
     font-weight: 700;
 }
 
-ul {
+.promo-list {
     margin: 0 0 14px;
     padding-left: 20px;
 }
 
-ul:last-child {
+.promo-list:last-child {
     margin-bottom: 0;
 }
 
-li {
+.promo-list li {
     margin-bottom: 6px;
 }
 
-li:last-child {
+.promo-list li:last-child {
     margin-bottom: 0;
 }
 
-.chan-trang {
+.site-footer {
     max-width: 860px;
     margin: 16px auto 0;
     color: var(--color-muted);
@@ -139,14 +143,15 @@ li:last-child {
     text-align: center;
 }
 
-.chan-trang a {
+.site-footer a {
     color: var(--color-primary);
     text-decoration: none;
 }
 
-.chan-trang a:hover,
-.chan-trang a:focus-visible {
+.site-footer a:hover,
+.site-footer a:focus-visible {
     text-decoration: underline;
+    outline-offset: 2px;
 }
 
 @media (max-width: 680px) {
@@ -154,18 +159,18 @@ li:last-child {
         padding: 18px 12px;
     }
 
-    .than-noi-dung {
+    .promo-body {
         grid-template-columns: 1fr;
         gap: 16px;
         padding: 16px 18px 20px;
     }
 
-    .vach-ngan {
+    .promo-divider {
         width: 100%;
         height: 1px;
     }
 
-    .anh-san-pham {
+    .product-image {
         width: 135px;
     }
 }
