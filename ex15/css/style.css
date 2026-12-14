@@ -1,0 +1,203 @@
+:root {
+    color-scheme: light dark;
+    --color-bg: #E5E7EB;
+    --color-shell: #111827;
+    --color-screen-bg: #022C22;
+    --color-screen-text: #4ADE80;
+    --color-screen-sub: #86EFAC;
+    --color-btn-num: #25313F;
+    --color-btn-num-hover: #334155;
+    --color-btn-op: #0D6EFD;
+    --color-btn-op-hover: #0B5ED7;
+    --color-btn-clear: #DC2626;
+    --color-btn-clear-hover: #B91C1C;
+    --color-btn-eq: #16A34A;
+    --color-btn-eq-hover: #15803D;
+    --color-btn-text: #FFFFFF;
+    --color-muted: #475569;
+    --color-link: #0D6EFD;
+    --shadow-shell: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-bg: #0B1120;
+        --color-shell: #111827;
+        --color-muted: #94A3B8;
+        --color-link: #60A5FA;
+        --shadow-shell: 0 20px 50px rgba(0, 0, 0, 0.72);
+    }
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 32px 16px;
+    background-color: var(--color-bg);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.visually-hidden {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    white-space: nowrap;
+}
+
+.calc-page {
+    width: 100%;
+    max-width: 320px;
+}
+
+.calculator {
+    width: 100%;
+    padding: 18px;
+    border-radius: 16px;
+    background-color: var(--color-shell);
+    box-shadow: var(--shadow-shell);
+}
+
+.calc-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    min-height: 92px;
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background-color: var(--color-screen-bg);
+    color: var(--color-screen-text);
+    font-family: Consolas, "Courier New", monospace;
+    text-align: right;
+    overflow: hidden;
+}
+
+.calc-expression {
+    width: 100%;
+    min-height: 22px;
+    color: var(--color-screen-sub);
+    font-size: 15px;
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.calc-result {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    color: var(--color-screen-text);
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.15;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.calc-keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.calc-btn {
+    min-height: 54px;
+    border: none;
+    border-radius: 10px;
+    color: var(--color-btn-text);
+    font-family: inherit;
+    font-size: 19px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+.calc-btn:active {
+    transform: scale(0.96);
+}
+
+.calc-btn:focus-visible {
+    outline: 3px solid var(--color-screen-text);
+    outline-offset: 2px;
+}
+
+.btn-number {
+    background-color: var(--color-btn-num);
+}
+
+.btn-number:hover {
+    background-color: var(--color-btn-num-hover);
+}
+
+.btn-operator {
+    background-color: var(--color-btn-op);
+}
+
+.btn-operator:hover {
+    background-color: var(--color-btn-op-hover);
+}
+
+.btn-clear {
+    background-color: var(--color-btn-clear);
+}
+
+.btn-clear:hover {
+    background-color: var(--color-btn-clear-hover);
+}
+
+.btn-equals {
+    background-color: var(--color-btn-eq);
+}
+
+.btn-equals:hover {
+    background-color: var(--color-btn-eq-hover);
+}
+
+.btn-zero {
+    grid-column: span 2;
+}
+
+.site-footer {
+    margin-top: 16px;
+    color: var(--color-muted);
+    font-size: 12.5px;
+    text-align: center;
+}
+
+.site-footer a {
+    color: var(--color-link);
+    text-decoration: none;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    text-decoration: underline;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .calc-btn {
+        transition: none;
+    }
+
+    .calc-btn:active {
+        transform: none;
+    }
+}
