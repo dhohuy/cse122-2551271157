@@ -3,63 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Các món ngon Hà Nội</title>
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Trang bảng danh sách Các món ngon Hà Nội gồm 8 món đặc sản trình bày bằng bảng HTML5 ngữ nghĩa, zebra striping, biến CSS và chế độ tối.">
+    <meta property="og:title" content="Bài 06 — Bảng danh sách Các món ngon Hà Nội">
+    <meta property="og:description" content="Danh sách 8 món ngon Hà Nội trình bày với bố cục 2 cột, bảng zebra striping và hỗ trợ chế độ tối.">
+    <title>Bài 06 — Các món ngon Hà Nội</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="khung-thuc-don">
-        <h1>Các món ngon Hà Nội</h1>
+    <main class="menu-page">
+        <header class="menu-header">
+            <h1 id="menu-title">Các món ngon Hà Nội</h1>
+        </header>
 
-        <div class="bo-cuc">
-            <div class="cot-hinh">
-                <img src="images/Bat.gif" alt="Minh họa các món ngon Hà Nội">
+        <section class="menu-layout" aria-labelledby="menu-title">
+            <div class="image-column">
+                <img src="images/Bat.gif" alt="Minh họa bát món ngon Hà Nội" width="220" height="213" decoding="async">
             </div>
 
-            <div class="cot-bang">
-                <table>
-                    <thead>
-                        <tr>
-                            <th scope="col" class="cot-stt">STT</th>
-                            <th scope="col">Tên món ăn</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="cot-stt">1</td>
-                            <td>Bánh cuốn Thanh Trì</td>
-                        </tr>
-                        <tr>
-                            <td class="cot-stt">2</td>
-                            <td>Xôi Hà Nội</td>
-                        </tr>
-                        <tr>
-                            <td class="cot-stt">3</td>
-                            <td>Chả cá Lã Vọng</td>
-                        </tr>
-                        <tr>
-                            <td class="cot-stt">4</td>
-                            <td>Cháo Cóc</td>
-                        </tr>
-                        <tr>
-                            <td class="cot-stt">5</td>
-                            <td>Bánh Gai Ninh Giang</td>
-                        </tr>
-                        <tr>
-                            <td class="cot-stt">6</td>
-                            <td>Bún Thang Hà Nội</td>
-                        </tr>
-                        <tr>
-                            <td class="cot-stt">7</td>
-                            <td>Canh Lằng</td>
-                        </tr>
-                        <tr>
-                            <td class="cot-stt">8</td>
-                            <td>Vịt quay Lạng Sơn</td>
-                        </tr>
-                    </tbody>
-                </table>
+            <div class="table-column">
+                <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="menu-table-caption">
+                    <table class="menu-table">
+                        <caption id="menu-table-caption" class="visually-hidden">Danh sách 8 món ngon tiêu biểu của Hà Nội</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" class="col-index">STT</th>
+                                <th scope="col">Tên món ăn</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-index">1</td>
+                                <td>Bánh cuốn Thanh Trì</td>
+                            </tr>
+                            <tr>
+                                <td class="col-index">2</td>
+                                <td>Xôi Hà Nội</td>
+                            </tr>
+                            <tr>
+                                <td class="col-index">3</td>
+                                <td>Chả cá Lã Vọng</td>
+                            </tr>
+                            <tr>
+                                <td class="col-index">4</td>
+                                <td>Cháo Cóc</td>
+                            </tr>
+                            <tr>
+                                <td class="col-index">5</td>
+                                <td>Bánh Gai Ninh Giang</td>
+                            </tr>
+                            <tr>
+                                <td class="col-index">6</td>
+                                <td>Bún Thang Hà Nội</td>
+                            </tr>
+                            <tr>
+                                <td class="col-index">7</td>
+                                <td>Canh Lằng</td>
+                            </tr>
+                            <tr>
+                                <td class="col-index">8</td>
+                                <td>Vịt quay Lạng Sơn</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
-        </div>
+        </section>
+
+        <footer class="site-footer">
+            © 2026 CSE122 · 2551271157 · Trường Đại học Thủy lợi ·
+            <a href="https://github.com/dhohuy/cse122-2551271157" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </footer>
     </main>
 </body>
 </html>
