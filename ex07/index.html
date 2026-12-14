@@ -3,39 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
     <meta name="description" content="Trang chương trình khuyến mãi dầu gội Double Rich với dải tiêu đề kép, bố cục 2 cột ngăn cách dọc và ảnh sản phẩm nổi.">
+    <meta property="og:title" content="Bài 07 — Khuyến mãi dầu gội Double Rich">
+    <meta property="og:description" content="Chương trình khuyến mãi dầu gội Double Rich với dải tiêu đề kép và bố cục 2 cột responsive.">
     <title>Bài 07 — Khuyến mãi dầu gội Double Rich</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <main>
-        <article class="khung-km" aria-labelledby="tieu-de-km">
-            <header>
-                <h1 id="tieu-de-km">Công nghệ dầu gội dưỡng tóc mới</h1>
+        <article class="promo-card" aria-labelledby="promo-title">
+            <header class="promo-header">
+                <h1 id="promo-title">Công nghệ dầu gội dưỡng tóc mới</h1>
             </header>
-            <div class="dai-phu">Tỏa sáng cùng Double Rich</div>
+            <p class="promo-subheader">Tỏa sáng cùng Double Rich</p>
 
-            <div class="than-noi-dung">
-                <section class="cot-trai" aria-label="Sản phẩm khuyến mãi và đối tượng tham gia">
-                    <img class="anh-san-pham" src="images/DoubleRich.jpg" alt="Hai chai dầu gội Double Rich trong chương trình khuyến mãi">
+            <div class="promo-body">
+                <section class="promo-col-left" aria-labelledby="promo-products">
+                    <img class="product-image" src="images/DoubleRich.jpg" alt="Hai chai dầu gội Double Rich trong chương trình khuyến mãi" width="256" height="318" decoding="async">
 
-                    <h2 class="nhan-muc">Sản phẩm khuyến mãi</h2>
-                    <ul>
+                    <h2 class="section-heading" id="promo-products">Sản phẩm khuyến mãi</h2>
+                    <ul class="promo-list">
                         <li>Dầu gội Double Rich mới 200ml, 400ml có tem khuyến mãi.</li>
                     </ul>
 
-                    <h2 class="nhan-muc">Đối tượng tham gia</h2>
-                    <ul>
+                    <h2 class="section-heading">Đối tượng tham gia</h2>
+                    <ul class="promo-list">
                         <li>Áp dụng cho tất cả người tiêu dùng cuối cùng mua sản phẩm khuyến mãi.</li>
                         <li>Không áp dụng cho nhân viên, nhà phân phối, đại lý và các cá nhân kinh doanh sản phẩm của công ty.</li>
                     </ul>
                 </section>
 
-                <div class="vach-ngan" aria-hidden="true"></div>
+                <div class="promo-divider" aria-hidden="true"></div>
 
-                <section class="cot-phai" aria-label="Cách thức nhận giải">
-                    <h2 class="nhan-muc">Cách thức nhận giải</h2>
-                    <ul>
+                <section class="promo-col-right" aria-labelledby="promo-claim">
+                    <h2 class="section-heading" id="promo-claim">Cách thức nhận giải</h2>
+                    <ul class="promo-list">
                         <li><strong>Giải khuyến khích:</strong> đổi quà tại cửa hàng bán lẻ toàn quốc, từ 15/06/2005 đến 17h ngày 12/08/2005.</li>
                         <li><strong>Giải đặc biệt, nhất, nhì:</strong> cắt mã vạch trên chai dầu gội, gửi kèm phiếu trúng thưởng về văn phòng công ty trước ngày 31/07/2005 (theo dấu bưu điện).</li>
                     </ul>
@@ -43,7 +46,7 @@
             </div>
         </article>
 
-        <footer class="chan-trang">
+        <footer class="site-footer">
             © 2026 CSE122 · 2551271157 · Trường Đại học Thủy lợi ·
             <a href="https://github.com/dhohuy/cse122-2551271157" target="_blank" rel="noopener noreferrer">GitHub</a>
         </footer>
