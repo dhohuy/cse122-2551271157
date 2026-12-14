@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Đồng hồ số điện tử thời gian thực LED 7 thanh dùng ảnh GIF 00.gif–09.gif, setInterval mỗi giây và lời chào tự động theo giờ hệ thống.">
+    <meta property="og:title" content="Bài 13 — Đồng hồ số điện tử thời gian thực">
+    <meta property="og:description" content="Đồng hồ điện tử thời gian thực hiển thị hh:mm:ss bằng ảnh LED 7 thanh và lời chào theo buổi.">
+    <title>Bài 13 — Đồng hồ số điện tử thời gian thực</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="clock-page">
+        <article class="clock-card" aria-labelledby="clock-heading">
+            <header class="visually-hidden">
+                <h1 id="clock-heading">Đồng hồ số điện tử thời gian thực</h1>
+            </header>
+
+            <section class="led-panel" id="digital-clock" role="timer" aria-label="Đồng hồ thời gian thực">
+                <img id="hour-tens" class="led-digit" src="images/00.gif" alt="0" width="48" height="76" decoding="async">
+                <img id="hour-ones" class="led-digit" src="images/00.gif" alt="0" width="48" height="76" decoding="async">
+                <img class="led-colon" src="images/haicham.gif" alt=":" width="22" height="76" decoding="async">
+                <img id="min-tens" class="led-digit" src="images/00.gif" alt="0" width="48" height="76" decoding="async">
+                <img id="min-ones" class="led-digit" src="images/00.gif" alt="0" width="48" height="76" decoding="async">
+                <img class="led-colon" src="images/haicham.gif" alt=":" width="22" height="76" decoding="async">
+                <img id="sec-tens" class="led-digit" src="images/00.gif" alt="0" width="48" height="76" decoding="async">
+                <img id="sec-ones" class="led-digit" src="images/00.gif" alt="0" width="48" height="76" decoding="async">
+            </section>
+
+            <section class="greeting-box" aria-label="Lời chào theo thời gian trong ngày">
+                <p class="greeting-text" id="greeting-text">Chào buổi sáng</p>
+            </section>
+        </article>
+
+        <footer class="site-footer">
+            © 2026 CSE122 · 2551271157 · Trường Đại học Thủy lợi ·
+            <a href="https://github.com/dhohuy/cse122-2551271157" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
