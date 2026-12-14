@@ -1,0 +1,293 @@
+:root {
+    color-scheme: light dark;
+    --color-bg: #F5F3FF;
+    --color-surface: #FFFFFF;
+    --color-primary: #6D28D9;
+    --color-primary-hover: #5B21B6;
+    --color-on-primary: #FFFFFF;
+    --color-header-sub: #EDE9FE;
+    --color-text: #1F2937;
+    --color-done: #9CA3AF;
+    --color-border: #E5E7EB;
+    --color-dashed: #EDE9FE;
+    --color-input-bg: #FFFFFF;
+    --color-delete-bg: #FDE2E2;
+    --color-delete-hover: #FECACA;
+    --color-delete-text: #B91C1C;
+    --color-muted: #6B7280;
+    --shadow-app: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-bg: #0F172A;
+        --color-surface: #1E293B;
+        --color-primary: #7C3AED;
+        --color-primary-hover: #6D28D9;
+        --color-on-primary: #FFFFFF;
+        --color-header-sub: #DDD6FE;
+        --color-text: #F1F5F9;
+        --color-done: #94A3B8;
+        --color-border: #334155;
+        --color-dashed: #334155;
+        --color-input-bg: #0F172A;
+        --color-delete-bg: #450A0A;
+        --color-delete-hover: #7F1D1D;
+        --color-delete-text: #FCA5A5;
+        --color-muted: #94A3B8;
+        --shadow-app: 0 14px 36px rgba(0, 0, 0, 0.5);
+    }
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 32px 16px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.visually-hidden {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    white-space: nowrap;
+}
+
+.todo-page {
+    width: 100%;
+    max-width: 600px;
+}
+
+.todo-app {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-app);
+}
+
+.todo-header {
+    padding: 18px 24px;
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+}
+
+.todo-header h1 {
+    margin: 0 0 4px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.todo-header p {
+    margin: 0;
+    color: var(--color-header-sub);
+    font-size: 14px;
+}
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.todo-form input {
+    flex: 1;
+    min-width: 0;
+    min-height: 42px;
+    padding: 9px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-input-bg);
+    color: var(--color-text);
+    font: inherit;
+}
+
+.todo-form input:focus-visible {
+    border-color: var(--color-primary);
+    outline: 3px solid rgba(109, 40, 217, 0.25);
+    outline-offset: 1px;
+}
+
+.add-btn {
+    min-height: 42px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.add-btn:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.add-btn:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.todo-list {
+    margin: 0;
+    padding: 6px 24px;
+    list-style: none;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px dashed var(--color-dashed);
+}
+
+.todo-item:last-child {
+    border-bottom: none;
+}
+
+.todo-toggle {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 0;
+    border: none;
+    background: transparent;
+    color: var(--color-text);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.todo-toggle:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.check-box {
+    display: inline-flex;
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--color-primary);
+    border-radius: 5px;
+    color: var(--color-on-primary);
+    font-size: 13px;
+    font-weight: 700;
+    transition: background-color 0.15s ease;
+}
+
+.todo-title {
+    overflow-wrap: anywhere;
+}
+
+.todo-item.done .check-box {
+    background-color: var(--color-primary);
+}
+
+.todo-item.done .todo-title {
+    color: var(--color-done);
+    text-decoration: line-through;
+}
+
+.delete-btn {
+    padding: 5px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-delete-bg);
+    color: var(--color-delete-text);
+    font: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.delete-btn:hover {
+    background-color: var(--color-delete-hover);
+}
+
+.delete-btn:focus-visible {
+    outline: 2px solid var(--color-delete-text);
+    outline-offset: 2px;
+}
+
+.todo-empty {
+    padding: 20px 0;
+    color: var(--color-muted);
+    font-style: italic;
+    text-align: center;
+}
+
+.todo-summary {
+    padding: 14px 24px 18px;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-muted);
+    font-size: 13.5px;
+}
+
+.site-footer {
+    margin-top: 14px;
+    color: var(--color-muted);
+    font-size: 12.5px;
+    text-align: center;
+}
+
+.site-footer a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    .site-footer a {
+        color: #A78BFA;
+    }
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    text-decoration: underline;
+    outline-offset: 2px;
+}
+
+@media (max-width: 500px) {
+    body {
+        align-items: flex-start;
+        padding: 18px 12px;
+    }
+
+    .todo-header,
+    .todo-form,
+    .todo-list,
+    .todo-summary {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+}
