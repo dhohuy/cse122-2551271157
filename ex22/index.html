@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Trang minh họa chuyển đổi giao diện Sáng / Tối bằng CSS Variables trong :root, lớp .toi, nút gạt JavaScript và chuyển màu mượt transition.">
+    <meta property="og:title" content="Bài 22 — Chuyển đổi giao diện Sáng / Tối">
+    <meta property="og:description" content="Minh họa kỹ thuật Dark / Light Theme với CSS Custom Properties và nút gạt JavaScript.">
+    <title>Bài 22 — Chế độ Tối / Sáng (CSS Variables & JS)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="theme-page">
+        <header class="top-bar">
+            <h1>Chế độ Tối / Sáng</h1>
+            <button
+                class="theme-switch"
+                id="theme-toggle"
+                type="button"
+                role="switch"
+                aria-checked="false"
+                aria-label="Chuyển đổi chế độ Tối và Sáng"
+            >
+                <span class="switch-thumb" aria-hidden="true"></span>
+            </button>
+        </header>
+
+        <section class="cards-stack" aria-label="Giải thích kỹ thuật chuyển đổi giao diện">
+            <article class="info-card">
+                <h2>Biến CSS (CSS Variables)</h2>
+                <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Chuyển đổi bằng JavaScript</h2>
+                <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Chuyển màu mượt</h2>
+                <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+            </article>
+        </section>
+
+        <p class="status-note" id="theme-status" aria-live="polite">
+            Đây là giao diện ở chế độ SÁNG (đang bật).
+        </p>
+
+        <footer class="site-footer">
+            © 2026 CSE122 · 2551271157 · Trường Đại học Thủy lợi ·
+            <a href="https://github.com/dhohuy/cse122-2551271157" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
