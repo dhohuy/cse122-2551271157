@@ -1,0 +1,185 @@
+:root {
+    color-scheme: light dark;
+    --nen: #FFFFFF;
+    --chu: #0F172A;
+    --the: #F1F5F9;
+    --vien: #E2E8F0;
+    --nhan: #2563EB;
+    --track-off: #CBD5E1;
+    --track-on: #3B82F6;
+    --thumb: #FFFFFF;
+    --muted: #64748B;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --nen: #0F172A;
+        --chu: #E2E8F0;
+        --the: #1E293B;
+        --vien: #334155;
+        --nhan: #60A5FA;
+        --muted: #94A3B8;
+    }
+}
+
+body.toi {
+    color-scheme: dark;
+    --nen: #0F172A;
+    --chu: #E2E8F0;
+    --the: #1E293B;
+    --vien: #334155;
+    --nhan: #60A5FA;
+    --muted: #94A3B8;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    background-color: var(--nen);
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.theme-page {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.top-bar h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.theme-switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    width: 64px;
+    height: 32px;
+    padding: 4px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--track-off);
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.theme-switch:focus-visible {
+    outline: 3px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+body.toi .theme-switch {
+    background-color: var(--track-on);
+}
+
+.switch-thumb {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: var(--thumb);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+    transform: translateX(0);
+    transition: transform 0.25s ease;
+}
+
+body.toi .switch-thumb {
+    transform: translateX(32px);
+}
+
+.cards-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.info-card {
+    padding: 18px 22px;
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+    background-color: var(--the);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.info-card h2 {
+    margin: 0 0 6px;
+    color: var(--nhan);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.info-card p {
+    margin: 0;
+}
+
+.info-card code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background-color: rgba(148, 163, 184, 0.2);
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.92em;
+}
+
+.status-note {
+    margin: 18px 0 0;
+    color: var(--muted);
+    font-size: 13.5px;
+}
+
+.site-footer {
+    margin-top: 28px;
+    padding-top: 14px;
+    border-top: 1px solid var(--vien);
+    color: var(--muted);
+    font-size: 12.5px;
+    text-align: center;
+}
+
+.site-footer a {
+    color: var(--nhan);
+    text-decoration: none;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    text-decoration: underline;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .info-card,
+    .theme-switch,
+    .switch-thumb {
+        transition: none;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    .top-bar h1 {
+        font-size: 22px;
+    }
+}
