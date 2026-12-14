@@ -1,7 +1,7 @@
 # Bài 05 — Trang giới thiệu Công ty Hoa tươi Nhân Ái
 
 ## Description
-Trang giới thiệu **Công ty Hoa tươi Nhân Ái** với bố cục 2 cột dùng CSS Grid (`220px 1fr`), ảnh hoa hồng `images/Rose.gif` nền trong suốt ở cột trái, hai mục nội dung có nhãn nền hồng `#FFC0CB` dùng 2 kiểu danh sách `square` và `circle`, cùng dòng bản quyền gạch chân màu xanh dương `#0000EE`. Bài làm sử dụng HTML5 ngữ nghĩa, biến CSS `:root`, responsive và hỗ trợ Dark Mode (`prefers-color-scheme: dark`).
+Trang web giới thiệu **Công ty Hoa tươi Nhân Ái** sử dụng bố cục 2 cột bằng CSS Grid (`220px 1fr`), cột trái hiển thị ảnh hoa hồng nền trong suốt (`images/Rose.gif`), cột phải trình bày hai mục **1. Giới thiệu** (danh sách `square`) và **2. Liên hệ** (danh sách `circle`) kèm dòng bản quyền chân trang. Bài làm áp dụng đầy đủ quy ước tên lớp CSS tiếng Anh, thẻ ngữ nghĩa HTML5 (`<header>`, `<article>`, `<section>`, `<footer>`), siêu dữ liệu Open Graph, biến CSS `:root` và hỗ trợ chế độ tối (`prefers-color-scheme: dark`).
 
 ## Structure
 ```text
@@ -14,12 +14,15 @@ ex05/
     └── Rose.gif
 ```
 
+## Installation
+```bash
+git clone https://github.com/dhohuy/cse122-2551271157.git
+cd cse122-2551271157
+```
+
 ## Usage
-1. Clone repository:
-   ```bash
-   git clone https://github.com/dhohuy/cse122-2551271157.git
-   ```
-2. Mở tệp `ex05/index.html` trực tiếp bằng trình duyệt hoặc qua Live Server trong VS Code.
+1. Mở tệp `ex05/index.html` trực tiếp bằng trình duyệt (Microsoft Edge / Google Chrome).
+2. Thu hẹp cửa sổ trình duyệt để kiểm tra bố cục responsive 1 cột hoặc chuyển Light/Dark Mode.
 
 ## Screenshot
 ![Giao diện Bài 05 — Công ty Hoa tươi Nhân Ái](../docs/screenshots/ex05.png)
