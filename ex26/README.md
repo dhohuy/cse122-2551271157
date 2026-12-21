@@ -7,6 +7,7 @@
 ```text
 ex26/
 ├── index.html
+├── preview.png
 ├── README.md
 ├── css/
 │   └── style.css
@@ -35,7 +36,7 @@ cd cse122-2551271157
 2. Điền đầy đủ thông tin và nhấn **Đăng ký ngay** để xem kết quả; nhấn **Nhập lại** để đặt lại biểu mẫu.
 
 ## Screenshot
-![Giao diện Bài 26 — Form đăng ký CLB Lập trình Web](../docs/screenshots/ex26.png)
+![Giao diện Bài 26 — Form đăng ký CLB Lập trình Web](preview.png)
 
 ## Author / Contact
 - **Họ và tên**: Đỗ Hoành Quang Huy
