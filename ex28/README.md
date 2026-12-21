@@ -7,6 +7,7 @@ Trang trình chiếu **Khám phá điểm đến** xây dựng bằng **Bootstra
 ```text
 ex28/
 ├── index.html
+├── preview.png
 ├── README.md
 ├── css/
 │   └── style.css
@@ -36,7 +37,7 @@ cd cse122-2551271157
 2. Nhấn nút `<` / `>`, các chấm chỉ báo hoặc chuyển giữa 3 tab để xem thông tin.
 
 ## Screenshot
-![Giao diện Bài 28 — Trình chiếu ảnh Carousel và Tabs](../docs/screenshots/ex28.png)
+![Giao diện Bài 28 — Trình chiếu ảnh Carousel và Tabs](preview.png)
 
 ## Author / Contact
 - **Họ và tên**: Đỗ Hoành Quang Huy
