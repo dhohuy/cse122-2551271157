@@ -7,6 +7,7 @@ Giao diện **Bảng điều khiển học phần Web** (`CSE.TLU Admin`) xây d
 ```text
 ex30/
 ├── index.html
+├── preview.png
 ├── README.md
 └── css/
     └── style.css
@@ -33,7 +34,7 @@ cd cse122-2551271157
 2. Thu hẹp cửa sổ màn hình dưới `768px` hoặc chuyển đổi chế độ Sáng/Tối để kiểm tra bố cục responsive.
 
 ## Screenshot
-![Giao diện Bài 30 — Bảng điều khiển quản trị Admin Dashboard](../docs/screenshots/ex30.png)
+![Giao diện Bài 30 — Bảng điều khiển quản trị Admin Dashboard](preview.png)
 
 ## Author / Contact
 - **Họ và tên**: Đỗ Hoành Quang Huy
