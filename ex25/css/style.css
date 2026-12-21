@@ -57,3 +57,20 @@ main {
   height: var(--card-img-height);
   object-fit: cover;
 }
+
+.navbar.bg-primary .nav-link {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.navbar.bg-primary .nav-link:hover,
+.navbar.bg-primary .nav-link:focus-visible,
+.navbar.bg-primary .nav-link.active {
+  color: #ffffff;
+}
+
+@media (max-width: 991.98px) {
+  .drawer-body .navbar-nav {
+    margin-inline-start: 0;
+    align-items: flex-start;
+  }
+}
