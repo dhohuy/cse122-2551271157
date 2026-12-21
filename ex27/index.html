@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang danh lam thắng cảnh Việt Nam sử dụng Bootstrap 6 Card, native Dialog và exclusive Accordion.">
+  <meta name="theme-color" content="#dc3545">
+  <title>Danh lam thắng cảnh — CSE.TLU</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1 py-7">
+  <a class="visually-hidden-focusable skip-link" href="#main-content">Chuyển tới nội dung chính</a>
+
+  <main id="main-content" class="container">
+    <h1 class="h2 text-center fg-danger fw-bold mb-7">Danh lam thắng cảnh</h1>
+
+    <section aria-label="Danh sách 3 danh lam thắng cảnh">
+      <div class="row g-7">
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/2-son-doong.jpg"
+              alt="Bên trong Hang Sơn Đoòng với giếng trời và thảm thực vật xanh tươi"
+              width="640"
+              height="360"
+              loading="eager"
+              decoding="async">
+            <div class="card-body d-flex flex-column">
+              <h2 class="card-title fs-lg fw-bold">Hang Sơn Đoòng</h2>
+              <p class="card-text fg-3 flex-grow-1">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+              <button
+                class="btn-solid theme-danger mt-auto w-100"
+                type="button"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Hang Sơn Đoòng"
+                data-info="Nằm tại Vườn quốc gia Phong Nha - Kẻ Bàng (Quảng Bình), Sơn Đoòng là hang động tự nhiên lớn nhất thế giới với hệ sinh thái rừng nguyên sinh và sông ngầm độc đáo.">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/5-mekong.jpg"
+              alt="Khung cảnh sông nước miệt vườn xanh mát ở Đồng bằng sông Cửu Long"
+              width="640"
+              height="360"
+              loading="lazy"
+              decoding="async">
+            <div class="card-body d-flex flex-column">
+              <h2 class="card-title fs-lg fw-bold">Đồng bằng sông Cửu Long</h2>
+              <p class="card-text fg-3 flex-grow-1">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
+              <button
+                class="btn-solid theme-danger mt-auto w-100"
+                type="button"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Đồng bằng sông Cửu Long"
+                data-info="Vùng đất chín rồng nổi bật với chợ nổi Cái Răng, miệt vườn trái cây quanh năm, rừng tràm Trà Sư và nét sinh hoạt sông nước hiền hòa của người dân miền Tây.">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/6-phong-nha.jpg"
+              alt="Cửa Động Phong Nha soi bóng trên dòng sông Son xanh biếc"
+              width="640"
+              height="360"
+              loading="lazy"
+              decoding="async">
+            <div class="card-body d-flex flex-column">
+              <h2 class="card-title fs-lg fw-bold">Động Phong Nha</h2>
+              <p class="card-text fg-3 flex-grow-1">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
+              <button
+                class="btn-solid theme-danger mt-auto w-100"
+                type="button"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Động Phong Nha"
+                data-info="Động Phong Nha nổi tiếng với hành trình đi thuyền trên sông Son, chiêm ngưỡng hệ thống nhũ đá hàng triệu năm tuổi và không khí mát lạnh quanh năm.">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-7" aria-labelledby="infoHeading">
+      <h2 class="visually-hidden" id="infoHeading">Thông tin du lịch</h2>
+      <div class="accordion theme-primary shadow-sm" id="ac">
+        <details class="accordion-item" name="ac" open>
+          <summary class="accordion-header">
+            <span>Kinh nghiệm du lịch</span>
+            <svg class="accordion-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </summary>
+          <div class="accordion-body">
+            Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.
+          </div>
+        </details>
+
+        <details class="accordion-item" name="ac">
+          <summary class="accordion-header">
+            <span>Chi phí dự kiến</span>
+            <svg class="accordion-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </summary>
+          <div class="accordion-body">
+            Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+    <div class="dialog-header">
+      <h2 class="dialog-title fs-lg fw-bold mb-0" id="mdTitle">Chi tiết điểm đến</h2>
+      <button class="btn-close" type="button" data-bs-dismiss="dialog" aria-label="Đóng hộp thoại"></button>
+    </div>
+    <div class="dialog-body" id="mdBody"></div>
+    <div class="dialog-footer">
+      <button class="btn-solid theme-secondary" type="button" data-bs-dismiss="dialog">Đóng</button>
+    </div>
+  </dialog>
+
+  <footer class="container text-center fg-3 mt-7">
+    <p class="mb-0">
+      <small><span aria-hidden="true">©</span> 2026 CSE.TLU <span aria-hidden="true">·</span> Danh lam thắng cảnh</small>
+    </p>
+  </footer>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module">
+    const dialog = document.getElementById('md');
+    const dialogTitle = document.getElementById('mdTitle');
+    const dialogBody = document.getElementById('mdBody');
+
+    if (dialog && dialogTitle && dialogBody) {
+      dialog.addEventListener('show.bs.dialog', (event) => {
+        const trigger = event.relatedTarget;
+        if (!trigger) return;
+
+        dialogTitle.textContent = trigger.getAttribute('data-title') || 'Chi tiết điểm đến';
+        dialogBody.textContent = trigger.getAttribute('data-info') || '';
+      });
+    }
+  </script>
+</body>
+</html>
