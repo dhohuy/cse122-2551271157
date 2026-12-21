@@ -7,6 +7,7 @@ Trang du lịch **Khám phá Việt Nam** (`CSE.TLU Travel`) xây dựng bằng 
 ```text
 ex25/
 ├── index.html
+├── preview.png
 ├── README.md
 ├── css/
 │   └── style.css
@@ -37,7 +38,7 @@ cd cse122-2551271157
 2. Thu hẹp màn hình dưới ngưỡng `lg` để kiểm tra nút mở menu drawer bên phải.
 
 ## Screenshot
-![Giao diện Bài 25 — Trang du lịch với Navbar và Grid](../docs/screenshots/ex25.png)
+![Giao diện Bài 25 — Trang du lịch với Navbar và Grid](preview.png)
 
 ## Author / Contact
 - **Họ và tên**: Đỗ Hoành Quang Huy
