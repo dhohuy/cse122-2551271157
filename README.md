@@ -1,12 +1,13 @@
 # CSE122-2551271157 — Bài tập Phát triển Ứng dụng Web cơ bản
 
 ## Description
-Kho lưu trữ bài tập thực hành môn **CSE122 — Phát triển ứng dụng Web cơ bản** (Trường Đại học Thủy lợi — TLU), gồm đầy đủ **24 bài tập** (`ex01` đến `ex24`) trải dài qua 3 chương:
+Kho lưu trữ bài tập thực hành môn **CSE122 — Phát triển ứng dụng Web cơ bản** (Trường Đại học Thủy lợi — TLU), gồm đầy đủ **30 bài tập** (`ex01` đến `ex30`) trải dài qua 4 chương:
 - **Chương 1 (`ex01`–`ex11`)**: HTML5 Cơ Bản & Thẻ Ngữ Nghĩa
 - **Chương 2 (`ex12`–`ex17`)**: Lập Trình Tương Tác Với JavaScript
 - **Chương 3 (`ex18`–`ex24`)**: CSS3 Hiện Đại — Bố Cục & Hiệu Ứng Nâng Cao
+- **Chương 4 (`ex25`–`ex30`)**: Thiết Kế Giao Diện Responsive Với Bootstrap 6
 
-Toàn bộ 24 bài làm đều tuân thủ chặt chẽ quy chuẩn nộp bài và các tiêu chí chất lượng mã nguồn hiện đại:
+Toàn bộ 30 bài làm đều tuân thủ chặt chẽ quy chuẩn nộp bài và các tiêu chí chất lượng mã nguồn hiện đại:
 - Tổ chức thư mục chuẩn hóa cho từng bài (`exNN/index.html`, `exNN/css/style.css`, `exNN/js/script.js` khi có JS, `exNN/images/`, `exNN/README.md`).
 - Sử dụng thẻ ngữ nghĩa HTML5 (`<header>`, `<nav>`, `<main>`, `<article>`, `<section>`, `<aside>`, `<footer>`), phân cấp tiêu đề tuần tự (`h1 → h2 → h3`), thuộc tính ARIA, `<caption>` cho bảng, kích thước tường minh (`width`/`height`, `decoding="async"`) cho mọi hình ảnh và siêu dữ liệu (`description`, `color-scheme`, Open Graph).
 - Quản lý bảng màu tập trung bằng biến CSS `:root`, tên lớp tiếng Anh chuẩn hóa, hỗ trợ tự động chế độ tối (`@media (prefers-color-scheme: dark)`), tối ưu hiển thị tiếng Việt sắc nét trên Windows và bố cục responsive không tràn ngang trên di động.
@@ -20,10 +21,11 @@ cse122-2551271157/
 ├── README.md
 ├── docs/
 │   └── screenshots/
-│       └── ex01.png ... ex24.png
+│       └── ex01.png ... ex30.png
 ├── ex01/ ... ex11/   # Chương 1: HTML5 Cơ Bản & Thẻ Ngữ Nghĩa
 ├── ex12/ ... ex17/   # Chương 2: Lập Trình Tương Tác Với JavaScript
-└── ex18/ ... ex24/   # Chương 3: CSS3 Hiện Đại — Bố Cục & Hiệu Ứng Nâng Cao
+├── ex18/ ... ex24/   # Chương 3: CSS3 Hiện Đại — Bố Cục & Hiệu Ứng Nâng Cao
+└── ex25/ ... ex30/   # Chương 4: Thiết Kế Giao Diện Responsive Với Bootstrap 6
 ```
 
 ## Danh sách bài tập
@@ -63,6 +65,16 @@ cse122-2551271157/
 | **ex22** | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [ex22/index.html](ex22/index.html) | [ex22/README.md](ex22/README.md) |
 | **ex23** | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [ex23/index.html](ex23/index.html) | [ex23/README.md](ex23/README.md) |
 | **ex24** | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [ex24/index.html](ex24/index.html) | [ex24/README.md](ex24/README.md) |
+
+### Chương 4: Thiết Kế Giao Diện Responsive Với Bootstrap 6 (`ex25`–`ex30`)
+| Bài | Tên bài tập | Tệp chính | Tài liệu |
+| :--- | :--- | :--- | :--- |
+| **ex25** | Trang du lịch với Navbar & Grid | [ex25/index.html](ex25/index.html) | [ex25/README.md](ex25/README.md) |
+| **ex26** | Form đăng ký CLB Lập trình Web với Bootstrap | [ex26/index.html](ex26/index.html) | [ex26/README.md](ex26/README.md) |
+| **ex27** | Trang sản phẩm du lịch với Card, Modal & Accordion | [ex27/index.html](ex27/index.html) | [ex27/README.md](ex27/README.md) |
+| **ex28** | Trình chiếu ảnh Carousel & Tabs | [ex28/index.html](ex28/index.html) | [ex28/README.md](ex28/README.md) |
+| **ex29** | Bảng dữ liệu sinh viên & Phân trang | [ex29/index.html](ex29/index.html) | [ex29/README.md](ex29/README.md) |
+| **ex30** | Bảng điều khiển quản trị Admin Dashboard | [ex30/index.html](ex30/index.html) | [ex30/README.md](ex30/README.md) |
 
 ## Installation
 ```bash
@@ -106,6 +118,14 @@ cd cse122-2551271157
 ![Bài 22 — Chuyển đổi chế độ Sáng và Tối](docs/screenshots/ex22.png)
 ![Bài 23 — Thư viện ảnh hiệu ứng Hover Zoom](docs/screenshots/ex23.png)
 ![Bài 24 — Bảng giá khoá học 3 gói dịch vụ](docs/screenshots/ex24.png)
+
+### Chương 4 (`ex25`–`ex30`)
+![Bài 25 — Trang du lịch với Navbar và Grid](docs/screenshots/ex25.png)
+![Bài 26 — Form đăng ký CLB Lập trình Web](docs/screenshots/ex26.png)
+![Bài 27 — Danh lam thắng cảnh Card, Modal và Accordion](docs/screenshots/ex27.png)
+![Bài 28 — Trình chiếu ảnh Carousel và Tabs](docs/screenshots/ex28.png)
+![Bài 29 — Bảng dữ liệu sinh viên và Phân trang](docs/screenshots/ex29.png)
+![Bài 30 — Bảng điều khiển quản trị Admin Dashboard](docs/screenshots/ex30.png)
 
 ## Author / Contact
 - **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản (Trường Đại học Thủy lợi — TLU)
