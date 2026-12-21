@@ -64,3 +64,8 @@ body {
 details[open] .accordion-icon {
   transform: rotate(180deg);
 }
+
+.accordion-header:focus-visible {
+  outline: 2px solid var(--accent-danger);
+  outline-offset: -2px;
+}
