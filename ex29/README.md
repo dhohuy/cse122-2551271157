@@ -7,6 +7,7 @@ Trang **Bảng kết quả học tập** Học kỳ 2 - 2026 xây dựng bằng 
 ```text
 ex29/
 ├── index.html
+├── preview.png
 ├── README.md
 └── css/
     └── style.css
@@ -32,7 +33,7 @@ cd cse122-2551271157
 2. Bấm vào các nút trang `1`, `2`, `3`, `Trước`, `Sau` để kiểm tra tương tác phân trang.
 
 ## Screenshot
-![Giao diện Bài 29 — Bảng dữ liệu sinh viên và Phân trang](../docs/screenshots/ex29.png)
+![Giao diện Bài 29 — Bảng dữ liệu sinh viên và Phân trang](preview.png)
 
 ## Author / Contact
 - **Họ và tên**: Đỗ Hoành Quang Huy
