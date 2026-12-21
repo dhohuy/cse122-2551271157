@@ -41,3 +41,14 @@ body {
     height: 240px;
   }
 }
+
+.carousel-overlay .carousel-indicators button {
+  border-color: rgba(255, 255, 255, 0.9);
+  background-color: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+.carousel-overlay .carousel-indicators button.active {
+  background-color: #ffffff;
+  border-color: #ffffff;
+}
