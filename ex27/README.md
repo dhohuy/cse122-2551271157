@@ -7,6 +7,7 @@ Trang giới thiệu **Danh lam thắng cảnh** sử dụng **Bootstrap 6 (`6.0
 ```text
 ex27/
 ├── index.html
+├── preview.png
 ├── README.md
 ├── css/
 │   └── style.css
@@ -36,7 +37,7 @@ cd cse122-2551271157
 2. Bấm nút **Chi tiết** trên từng thẻ để mở hộp thoại thông tin và bấm tiêu đề Accordion để đóng/mở.
 
 ## Screenshot
-![Giao diện Bài 27 — Danh lam thắng cảnh Card, Modal và Accordion](../docs/screenshots/ex27.png)
+![Giao diện Bài 27 — Danh lam thắng cảnh Card, Modal và Accordion](preview.png)
 
 ## Author / Contact
 - **Họ và tên**: Đỗ Hoành Quang Huy
